@@ -9,3 +9,5 @@ labs/lab03/data/*.db
 labs/lab03/data/*.db-*
 .pytest_cache/
 .env
+__pycache__/
+*.pyc
